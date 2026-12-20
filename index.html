@@ -88,9 +88,6 @@
   .admin-user { display: flex; align-items: center; gap: 6px; background: #120e24; border: 1px solid #2c2450; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 0.8em; flex-wrap: wrap; }
   .admin-user.banned { border-color: #ff5c8a; opacity: 0.75; }
   .admin-user .au-name { font-weight: bold; flex: 1; min-width: 100px; }
-  .admin-btn { background: linear-gradient(45deg, #ffd76a, #ff9d2e); border: none; color: #2b1500; font-weight: bold; padding: 5px 8px; border-radius: 6px; cursor: pointer; font-size: 0.72em; }
-  .admin-btn.ban { background: linear-gradient(45deg, #ff5c8a, #c92a5a); color: #fff; }
-  .admin-btn.unban { background: linear-gradient(45deg, #38ef7d, #12a94a); color: #052a15; }
   .transfer-row { display: flex; gap: 8px; flex-wrap: wrap; }
   .transfer-input { flex: 1; min-width: 120px; padding: 10px 12px; border-radius: 10px; border: 1px solid #3a3260; background: #120e24; color: #fff; font-size: 0.9em; }
   .transfer-btn { background: linear-gradient(45deg, #b06bff, #7b3fe4); border: none; color: #fff; font-weight: bold; padding: 10px 16px; border-radius: 10px; cursor: pointer; font-size: 0.85em; }
@@ -199,4 +196,12 @@
       <div class="wheel-timer" id="wheelTimer"></div>
     </div>
 
-    <div class="settings-screen" id="calendar
+    <div class="settings-screen" id="calendarScreen">
+      <div class="settings-header"><div class="icon-btn" onclick="closeCalendar()">←</div><h2>📅 КАЛЕНДАРЬ НАГРАД</h2></div>
+      <div class="settings-body">
+        <div id="calendarGrid" style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;"></div>
+      </div>
+    </div>
+
+    <div class="settings-screen" id="shopScreen">
+      <div class="settings-h
