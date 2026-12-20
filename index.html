@@ -79,7 +79,6 @@
   .setting-row .s-title { font-weight: bold; font-size: 0.92em; }
   .setting-row .s-desc { font-size: 0.75em; color: #8f82b8; margin-top: 2px; }
   .btn-outline { background: #1a1533; border: 1px solid #b06bff; color: #d9c8ff; padding: 10px 16px; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 0.85em; }
-  .btn-danger { background: linear-gradient(45deg, #ff5c8a, #c92a5a); border: none; color: #fff; padding: 10px 16px; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 0.85em; }
   .dev-screen { position: absolute; inset: 0; z-index: 35; background: #0d0b1a; overflow-y: auto; display: none; flex-direction: column; }
   .dev-screen.active { display: flex; }
   .dev-body { padding: 18px; max-width: 720px; width: 100%; margin: 0 auto; }
@@ -131,7 +130,6 @@
   .shop-card .sc-desc { font-size: 0.7em; color: #8f82b8; margin-bottom: 8px; }
   .shop-card .sc-price { font-size: 0.85em; font-weight: bold; color: #ffd76a; margin-bottom: 8px; }
   .shop-card .sc-buy { width: 100%; padding: 8px; border-radius: 8px; border: none; background: linear-gradient(45deg, #ffd76a, #ff9d2e); color: #2b1500; font-weight: bold; font-size: 0.8em; cursor: pointer; }
-  .shop-card .sc-buy:disabled { opacity: 0.4; cursor: not-allowed; }
 </style>
 </head>
 <body>
@@ -195,4 +193,10 @@
         <div class="wheel-outer"></div>
         <div class="wheel-pointer-top"></div>
         <div class="wheel-disc" id="wheelDisc"><div class="wheel-labels" id="wheelLabels"></div></div>
-        <button cl
+        <button class="wheel-center" id="wheelBtn" onclick="spinWheel()">ИГРАТЬ</button>
+      </div>
+      <div class="wheel-result" id="wheelResult">Крути колесо!</div>
+      <div class="wheel-timer" id="wheelTimer"></div>
+    </div>
+
+    <div class="settings-screen" id="calendar
