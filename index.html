@@ -105,69 +105,31 @@
   .profile-stat .st-lbl { font-size: 0.65em; color: #8f82b8; margin-top: 2px; text-transform: uppercase; }
   .toast { position: fixed; top: 14px; left: 50%; transform: translateX(-50%) translateY(-80px); background: linear-gradient(45deg, #b06bff, #7b3fe4); color: #fff; padding: 10px 22px; border-radius: 10px; font-weight: bold; font-size: 0.85em; z-index: 9000; transition: transform 0.3s; }
   .toast.show { transform: translateX(-50%) translateY(0); }
-
-  /* ===== КОЛЕСО (КРУГЛОЕ, АДАПТИВНОЕ) ===== */
-  .wheel-screen { position: absolute; inset: 0; z-index: 40; background: radial-gradient(circle at 50% 20%, #1b1038, #08040f 80%); display: none; flex-direction: column; align-items: center; padding: 14px 10px; overflow: auto; }
+  .wheel-screen { position: absolute; inset: 0; z-index: 40; background: radial-gradient(circle at 50% 20%, #1b1038, #08040f 80%); display: none; flex-direction: column; align-items: center; padding: 14px 10px; overflow: hidden; }
   .wheel-screen.active { display: flex; }
   .wheel-tabs { display: flex; gap: 10px; margin-bottom: 10px; font-size: 0.6em; color: #7a6f9a; text-align: center; flex-wrap: wrap; justify-content: center; }
   .wheel-tabs > div { min-width: 70px; cursor: pointer; }
   .wheel-tabs .active { color: #fff; font-weight: bold; }
-  .wheel-stage { position: relative; width: min(300px, 78vw); aspect-ratio: 1 / 1; margin: 10px auto; }
+  .wheel-stage { position: relative; width: 170px; height: 170px; margin: 10px auto; }
   .wheel-outer { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #e8e8ff, #8a7fbf 60%, #3a2a6a); border: 3px solid #d9d0ff; }
   .wheel-pointer-top { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 16px solid #ffd76a; z-index: 6; }
   .wheel-disc { position: absolute; inset: 10px; border-radius: 50%; overflow: hidden; transition: transform 4s cubic-bezier(0.15,0.85,0.25,1); }
   .wheel-labels { position: absolute; inset: 0; pointer-events: none; }
   .wheel-label { position: absolute; left: 50%; top: 50%; font-weight: 900; font-size: 0.55em; color: #fff; }
-  .wheel-center { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 20%; aspect-ratio: 1/1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #3a2a7a, #120626); border: 3px solid #d9d0ff; display: flex; align-items: center; justify-content: center; cursor: pointer; font-weight: 900; font-size: 0.65em; color: #fff; z-index: 7; }
+  .wheel-center { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #3a2a7a, #120626); border: 3px solid #d9d0ff; display: flex; align-items: center; justify-content: center; cursor: pointer; font-weight: 900; font-size: 0.65em; color: #fff; z-index: 7; }
   .wheel-center:disabled { opacity: 0.6; cursor: not-allowed; }
   .wheel-result { min-height: 26px; font-size: 1em; font-weight: bold; color: #ffe07a; margin-top: 8px; text-align: center; }
   .wheel-timer { font-size: 0.75em; color: #b9a8e6; margin-bottom: 8px; text-align: center; min-height: 18px; }
-
-  /* ===== АКЦИИ ===== */
-  .shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
   .shop-card { background: #1a1533; border: 1px solid #2c2450; border-radius: 14px; padding: 14px; text-align: center; }
   .shop-card .sc-icon { font-size: 2.2em; margin-bottom: 6px; }
   .shop-card .sc-title { font-weight: bold; font-size: 0.85em; margin-bottom: 4px; }
   .shop-card .sc-desc { font-size: 0.7em; color: #8f82b8; margin-bottom: 8px; }
   .shop-card .sc-price { font-size: 0.85em; font-weight: bold; color: #ffd76a; margin-bottom: 8px; }
   .shop-card .sc-buy { width: 100%; padding: 8px; border-radius: 8px; border: none; background: linear-gradient(45deg, #ffd76a, #ff9d2e); color: #2b1500; font-weight: bold; font-size: 0.8em; cursor: pointer; }
-
-  /* ===== БАН ПОПАП ===== */
-  .ban-popup { position: fixed; inset: 0; z-index: 8000; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; padding: 20px; }
-  .ban-popup.show { display: flex; }
-  .ban-popup-card { background: #1a1533; border: 2px solid #ff5c8a; border-radius: 18px; padding: 28px; max-width: 340px; text-align: center; }
-
-  /* ===== АНТИ-ЧИТ ===== */
-  .anticheat-screen { position: fixed; inset: 0; z-index: 99999; background: #000; display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 30px; }
-  .anticheat-screen.show { display: flex; }
-  .anticheat-icon { font-size: 5em; margin-bottom: 20px; }
-  .anticheat-title { font-size: 1.8em; font-weight: 900; color: #ff416c; margin-bottom: 12px; letter-spacing: 2px; }
-  .anticheat-desc { font-size: 0.95em; color: #aaa; max-width: 400px; line-height: 1.5; }
-
-  @media (orientation: landscape) and (max-height: 500px) {
-    .wheel-stage { width: min(200px, 40vh); }
-  }
 </style>
 </head>
 <body>
-
-<!-- АНТИ-ЧИТ -->
-<div class="anticheat-screen" id="anticheatScreen">
-  <div class="anticheat-icon">⚠️</div>
-  <div class="anticheat-title">ОБНАРУЖЕНО ИЗМЕНЕНИЕ КОДА</div>
-  <div class="anticheat-desc">Игра заблокирована. Код сайта был изменён.<br>Обновите страницу.</div>
-</div>
-
-<!-- БАН ПОПАП -->
-<div class="ban-popup" id="banPopup">
-  <div class="ban-popup-card">
-    <div style="font-size:3em;margin-bottom:10px;">🚫</div>
-    <div style="font-size:1.3em;font-weight:900;color:#ff5c8a;margin-bottom:10px;">АККАУНТ ЗАБАНЕН</div>
-    <div id="banPopupInfo" style="font-size:0.85em;color:#b9a8e6;margin-bottom:16px;line-height:1.5;"></div>
-    <button class="transfer-btn" style="width:100%;margin-bottom:8px;" onclick="closeBanPopup(); openChatFromLogin();">💬 Написать в поддержку</button>
-    <button class="btn-outline" style="width:100%;" onclick="closeBanPopup()">Закрыть</button>
-  </div>
-</div>
 
 <div class="auth-screen" id="authScreen">
   <div class="auth-box">
@@ -203,4 +165,43 @@
       <div class="game-card" onclick="openGame('blitz')"><div class="thumb">🎡</div><div class="card-title">БЛИЦТУРНИР</div></div>
       <div class="game-card" onclick="openGame('jackpot')"><div class="thumb">🎁</div><div class="card-title">ГРАНД ДЖЕКПОТ</div></div>
       <div class="game-card" onclick="openWheel()"><div class="thumb">🎯</div><div class="card-title">КОЛЕСО ФОРТУНЫ</div></div>
-      <div class="game-card" onclick="openCalendar()"><div class="thumb"
+      <div class="game-card" onclick="openCalendar()"><div class="thumb">📅</div><div class="card-title">КАЛЕНДАРЬ НАГРАД</div></div>
+      <div class="game-card" onclick="openShop()"><div class="thumb">🎁</div><div class="card-title">АКЦИИ</div></div>
+    </div>
+
+    <div class="game-screen" id="gameScreen">
+      <div class="game-bg" id="gameBg">
+        <div class="reels-frame" id="reelsFrame">
+          <div class="side-col"><div class="num">4</div><div class="num red">2</div><div class="num blue">8</div><div class="num pink">7</div><div class="num">1</div><div class="num green">6</div></div>
+          <div class="reels-wrap" id="reelsWrap"></div>
+          <div class="side-col"><div class="num">4</div><div class="num red">2</div><div class="num">9</div><div class="num pink">7</div><div class="num blue">1</div><div class="num green">3</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wheel-screen" id="wheelScreen">
+      <div class="wheel-tabs" id="wheelTabs">
+        <div class="active" onclick="switchWheel(0)">ОБЫЧНОЕ</div>
+        <div onclick="switchWheel(1)">СУПЕР</div>
+        <div onclick="switchWheel(2)">МЕГА</div>
+        <div onclick="switchWheel(3)">СЕКРЕТНОЕ</div>
+      </div>
+      <div class="wheel-stage">
+        <div class="wheel-outer"></div>
+        <div class="wheel-pointer-top"></div>
+        <div class="wheel-disc" id="wheelDisc"><div class="wheel-labels" id="wheelLabels"></div></div>
+        <button class="wheel-center" id="wheelBtn" onclick="spinWheel()">ИГРАТЬ</button>
+      </div>
+      <div class="wheel-result" id="wheelResult">Крути колесо!</div>
+      <div class="wheel-timer" id="wheelTimer"></div>
+    </div>
+
+    <div class="settings-screen" id="calendarScreen">
+      <div class="settings-header"><div class="icon-btn" onclick="closeCalendar()">←</div><h2>📅 КАЛЕНДАРЬ НАГРАД</h2></div>
+      <div class="settings-body">
+        <div id="calendarGrid" style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;"></div>
+      </div>
+    </div>
+
+    <div class="settings-screen" id="shopScreen">
+      <div class="settings-h
